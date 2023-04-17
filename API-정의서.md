@@ -12,5 +12,4 @@ POST /api/v1/member/join
 
 ```
 POST /api/v1/member/logged-in
-
 ```

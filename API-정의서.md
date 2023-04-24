@@ -13,3 +13,16 @@ POST /api/v1/member/join
 ```
 POST /api/v1/member/logged-in
 ```
+
+
+### 사용자 수정
+> 사용자 정보를 수정합니다.
+```
+PUT /api/v1/member
+```
+
+### 사용자 제거
+> 사용자 정보를 제거합니다.
+```
+DELETE /api/v1/member
+```

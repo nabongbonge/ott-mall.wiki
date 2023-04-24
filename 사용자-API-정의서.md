@@ -6,7 +6,9 @@
 POST /api/v1/member/join
 ```
 
-### parameter Body
+### parameter body
+
+
 
 
 

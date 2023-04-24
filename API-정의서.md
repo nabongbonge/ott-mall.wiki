@@ -14,7 +14,18 @@ POST /api/v1/member/join
 POST /api/v1/member/logged-in
 ```
 
+### 사용자 OTP 인증
+```
+POST /api/v1/member/otp
+```
 
+### 사용자 OTP 발급
+```
+GET /api/v1/member/otp/{email}
+```
+
+
+#### parameter
 
 ### 사용자 수정
 > 사용자 정보를 수정합니다.

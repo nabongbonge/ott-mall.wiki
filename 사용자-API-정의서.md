@@ -6,6 +6,10 @@
 POST /api/v1/member/join
 ```
 
+### parameter Body
+
+
+
 ## 사용자 로그인
 > 사용자가 로그인 합니다. 
 ```

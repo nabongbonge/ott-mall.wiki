@@ -36,6 +36,3 @@ PUT /api/v1/member
 DELETE /api/v1/member
 ```
 
-# 파트너
-
-

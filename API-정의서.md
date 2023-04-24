@@ -25,8 +25,6 @@ GET /api/v1/member/otp/{email}
 ```
 
 
-#### parameter
-
 ### 사용자 수정
 > 사용자 정보를 수정합니다.
 ```

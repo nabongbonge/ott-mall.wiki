@@ -13,11 +13,13 @@ POST /api/v1/member/logged-in
 ```
 
 ## 사용자 OTP 인증
+> 사용자 OTP 를 인증합니다
 ```
 POST /api/v1/member/otp
 ```
 
 ## 사용자 OTP 발급
+> 사용자 OTP 를 발급합니다
 ```
 GET /api/v1/member/otp/{email}
 ```

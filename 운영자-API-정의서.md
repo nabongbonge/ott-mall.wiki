@@ -47,7 +47,7 @@ Param명 | Type | 필수 | Default | 설명
 -- | -- | -- | -- | --
 managerId | string | O | N/A | 운영자아아디
 managerPw | string | O | N/A | 비밀번호
-newPassword | string | O | N/A | 새로운 비밀번호
+newPw | string | O | N/A | 새로운 비밀번호
 
 ### response parameter
 

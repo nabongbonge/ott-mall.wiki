@@ -54,8 +54,6 @@ Param명 | Type | 필수 | Default | 설명
 -- | -- | -- | -- | --
 memberToken | string | O | N/A | 사용자 토큰
 
-### response parameter
-
 ## 사용자 제거
 > 사용자 정보를 제거합니다.
 ```
@@ -68,7 +66,6 @@ Param명 | Type | 필수 | Default | 설명
 -- | -- | -- | -- | --
 memberToken | string | O | N/A | 사용자 토큰
 
-### response parameter
 
 ## 사용자 OTP 인증
 > 사용자 OTP 를 인증합니다
@@ -76,9 +73,19 @@ memberToken | string | O | N/A | 사용자 토큰
 POST /api/v1/member/otp
 ```
 
+
+
 ## 사용자 OTP 발급
 > 사용자 OTP 를 발급합니다
 ```
 GET /api/v1/member/otp/{email}
 ```
+
+### request parameter
+
+Param명 | Type | 필수 | Default | 설명
+-- | -- | -- | -- | --
+email| string | O | N/A | 이메일
+
+
 
